@@ -1,6 +1,6 @@
 **`differint.RLcoeffs(index_k, index_j, alpha)`**
 
-Calculates coefficients for the RL differintegral operator.
+Calculates coefficients for the [RL differintegral operator](RLpoint).
 
     Baleanu, D., Diethelm, K., Scalas, E., and Trujillo, J.J. (2012). Fractional
         Calculus: Models and Numerical Methods. World Scientific.
