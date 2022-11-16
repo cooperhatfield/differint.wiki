@@ -1,9 +1,10 @@
 **`differint.GLpoint(alpha, f_name, domain_start=0., domain_end=1., num_points=100)`**
 
-<ul>
+
 
 Computes the GL fractional derivative of a function at a point, given by `domain_end`.
 
+<ul>
 
 `alpha` : float <br/>
 The order of the differintegral to be computed.<br/>
@@ -19,6 +20,8 @@ The right-endpoint of the function domain; the point at which the differintegral
 
 `num_points` : integer<br/>
 The number of points in the domain. Default value is 100.<br/>
+
+</ul>
 
 ### Examples
 ```Python
