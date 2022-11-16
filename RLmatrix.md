@@ -1,6 +1,6 @@
 **`differint.RLmatrix(alpha, N)`**
 
-Define the coefficient matrix for the RL algorithm.
+Define the coefficient matrix for the [RL algorithm.](RL)
 
 <ul>
 
