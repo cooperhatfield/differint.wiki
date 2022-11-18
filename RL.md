@@ -1,4 +1,5 @@
 **`differint.RL(alpha, f_name, domain_start=0., domain_end=1., num_points=100)`**
+
 Calculate the RL algorithm using a trapezoid rule over an array of function values.
 
 <ul>
